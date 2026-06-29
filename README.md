@@ -7,7 +7,7 @@ This is the official code repository for the ECCV 2026 paper: **"Rectified Embed
 
 ## 🚀 News / Updates
 - **[2026-06-29]** The paper has been accepted by **ECCV 2026**!
-- **[Coming Soon]** 🚧 The code, pre-trained models, and the **Aerial MVGL Benchmark** are currently being cleaned up for public release. Please stay tuned! 
+- **[Coming Soon]** 🚧 The code, pre-trained models, and the **Aerial MVGL Benchmark** are currently being cleaned up for public release. Please stay tuned.
 
 ## 📖 Abstract
 
